@@ -8,7 +8,7 @@
     "test": "node --test test/*.test.js"
   },
   "devDependencies": {
-    "jsdom": "^31.0.1"
+    "jsdom": "^31.3.0"
   },
   "engines": { "node": ">=20" },
   "license": "MIT"
